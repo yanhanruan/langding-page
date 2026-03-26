@@ -1,0 +1,56 @@
+/* src/app/globals.css */
+/* 全局样式：Tailwind 指令 + CSS 自定义变量 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 品牌色 */
+    --color-brand: #15a868;
+    --color-brand-dark: #0d8a52;
+    --color-brand-light: #4ade80;
+
+    /* 字体 */
+    --font-sans: var(--font-inter), system-ui, sans-serif;
+  }
+
+  /* 暗黑模式变量 */
+  .dark {
+    --color-bg: #030712;
+    --color-surface: #111827;
+  }
+
+  /* 平滑滚动 */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* 隐藏 scrollbar 但保留功能 */
+  body {
+    @apply overflow-x-hidden;
+  }
+
+  /* 焦点样式统一 */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-[#15A868];
+  }
+}
+
+@layer utilities {
+  /* 动画：渐入上移 */
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out both;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
