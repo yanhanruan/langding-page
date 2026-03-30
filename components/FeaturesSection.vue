@@ -59,6 +59,11 @@ const featureList = [
     style: "outline",
   },
 ]
+
+// 这里通过 iconType 字段控制每张卡片显示哪一个 SVG 图标。
+// 新手如果要新增功能卡片，建议：
+// 1) 先在 featureList 里新增一项；
+// 2) 再在模板中补充对应 iconType 的 v-else-if 图标分支。
 </script>
 
 <template>

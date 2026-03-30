@@ -110,6 +110,7 @@ const navItems: NavItem[] = [
 
 const scrolled = ref(false)
 
+// 根据页面滚动距离设置顶部导航阴影，增强层次感
 const handleScroll = () => {
   scrolled.value = window.scrollY > 10
 }

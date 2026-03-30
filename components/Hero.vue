@@ -18,6 +18,12 @@ let textIndex = 0
 let isDeleting = false
 let timeoutId: any
 
+// 打字机效果核心逻辑：
+// - isDeleting=false 时逐字“输入”
+// - isDeleting=true 时逐字“删除”
+// - 删除到空字符串后，切换到下一条文案并继续循环
+// 这个函数是通过 setTimeout 递归调用自己的，不是 while 循环。
+
 const typeWriter = () => {
   const currentText = TYPEWRITER_TEXTS[textIndex]
   const speed = 60
@@ -44,10 +50,12 @@ const typeWriter = () => {
 }
 
 onMounted(() => {
+  // 组件挂载后启动动画
   typeWriter()
 })
 
 onUnmounted(() => {
+  // 组件卸载时务必清理定时器，避免内存泄漏
   clearTimeout(timeoutId)
 })
 
