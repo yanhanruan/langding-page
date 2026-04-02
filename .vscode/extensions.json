@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "vue.volar",
+    "vue.vscode-typescript-vue-plugin",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "usernamehw.errorlens",
+    "sdras.vue-vscode-snippets",
+    "bradlc.vscode-tailwindcss",
+    "lokalise.i18n-ally",
+    "eamodio.gitlens",
+    "mikestead.dotenv"
+  ]
+}
